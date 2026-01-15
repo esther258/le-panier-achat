@@ -1,0 +1,99 @@
+/*style général de la page*/
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+/* le conteneur du panier*/
+.container{
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(red, green, blue, alpha);
+}
+h1{
+    text-align: center;
+    color: #333;
+}
+/*affichage du prix total*/
+.cart-total{
+    background: #333;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+/*chaque ligne de produit*/
+.card-body {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid#eee;
+} 
+/*style pour les images de produits*/
+.product-img{
+    width: 70px;
+    height: 70px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+h3{
+    flex-grow: 1;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.unit-price{
+    font-weight: bold;
+    color: #27ae60;
+}
+
+/*bouton + et -*/
+.controls{
+    display: flex;
+    align-items: center;
+    gap: 10px; ;
+}
+
+.controls i{
+    font-size: 25px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.quantity {
+    font-size: 1.2rem²;
+    font-weight: bold;
+    margin: 0 15px;
+    min-width: 20px;
+    text-align: center;
+}
+
+.fa-plus-circle{color: #2ecc71;}
+.fa-minus-circle{color: #e67e22;}
+
+/*bouton poubelle et coeur */
+.action{
+    display: flex;
+    gap: 15px;
+}
+
+.fa-trash-alt{
+    color: #e74c3c;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+.fa-heart{
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.3;
+}
